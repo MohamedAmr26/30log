@@ -13,7 +13,7 @@ description = {
   homepage = "http://yonaba.github.io/30log",
   license = "MIT <http://www.opensource.org/licenses/mit-license.php>"
 }
-dependencies = {"lua >= 5.1, <=5.3"}
+dependencies = {"lua >= 5.1"}
 build = {
   type = "builtin",
   modules = {
