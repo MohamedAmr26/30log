@@ -2,7 +2,7 @@ package = "hamada_30log"
 version = "1.3.0-1"
 source = {
    url = "https://github.com/MohamedAmr26/30log/archive/refs/tags/v1.3.0-1.tar.gz",
-   dir = "30log-30log-1.3.0-1"
+   dir = "30log-1.3.0-1"
 }
 description = {
   summary = "30 lines library for object orientation",
