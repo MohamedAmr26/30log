@@ -1,4 +1,4 @@
-package = "30log"
+package = "hamada_30log"
 version = "1.3.0-1"
 source = {
    url = "https://github.com/Yonaba/30log/archive/30log-1.3.0-1.tar.gz",
@@ -17,10 +17,6 @@ dependencies = {"lua >= 5.1"}
 build = {
   type = "builtin",
   modules = {
-    ["30log"] = "30log.lua",
-    ["30log-clean"] = "30log-clean.lua",
-    ["30log-global"] = "30log-global.lua",
-    ["30log-singleton"] = "30log-singleton.lua",
-    ["30log-commons"] = "30log-commons.lua",
+    ["hamada_30log"] = "30log.lua",
   }
 }
